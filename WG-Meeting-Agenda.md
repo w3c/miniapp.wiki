@@ -1,11 +1,15 @@
 This is the MiniApps Working Group's agenda scratchspace.
 
-## Topics Proposed for Next Call (1 April 2021)
+# Topics Proposed for Next Call (1 April 2021)
+
+## 1. Status review of existing deliverables (against FPWD plan)
+## 2. Issues & PR discussion
 
 ### Manifest
 
 - [Naming of manifest members](https://github.com/w3c/miniapp-manifest/issues/1)
+- [i18n] (https://github.com/w3c/miniapp-manifest/pull/12) 
 
-### Others
+## 3. Others
 
 - CJK meeting preparation
