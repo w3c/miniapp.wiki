@@ -1,6 +1,6 @@
 This is the MiniApps Working Group's agenda scratchspace.
 
-## Topics Proposed for Next Call
+## Topics Proposed for Next Call (1 April 2021)
 
 ### Manifest
 
