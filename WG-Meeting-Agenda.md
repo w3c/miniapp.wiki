@@ -11,7 +11,7 @@ This is the MiniApps Working Group's agenda scratchspace.
 - [i18n](https://github.com/w3c/miniapp-manifest/pull/12) 
 
 #### Packaging
--
+- [restructuring of packaging spec](https://github.com/w3c/miniapp-packaging/pull/8)
 
 ### 3. Others
 
