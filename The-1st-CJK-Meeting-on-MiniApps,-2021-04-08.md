@@ -4,6 +4,8 @@ MiniApp vendors build complete ecosystems for users based on the hosting applica
 
 Questions:
 
+* What technologies/services does the MiniApp ecosystem include, and in which scenarios can they be applied? What are the differences between different MiniApp forms?
+
 ## MiniApps Technical Architecture
 
 This topic is about the technical architecture of MiniApps, such as the hosting runtime, manifest files, package structure, etc.
