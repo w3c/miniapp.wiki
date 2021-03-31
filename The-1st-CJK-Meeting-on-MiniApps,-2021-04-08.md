@@ -1,3 +1,5 @@
+[Meeting](https://www.w3.org/2021/03/miniapp-cjk/index.html) participants can edit this wiki page to add their own questions.
+
 ## MiniApps Ecosystem
 
 MiniApp vendors build complete ecosystems for users based on the hosting application or operating system.
