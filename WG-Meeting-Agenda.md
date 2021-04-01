@@ -16,4 +16,4 @@ This is the MiniApps Working Group's agenda scratchspace.
 ### 3. Others
 
 - CJK meeting preparation
-- WG landing page optimization
+- WG landing page info
