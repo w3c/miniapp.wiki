@@ -14,6 +14,6 @@ This is the MiniApps Working Group's agenda scratchspace.
 - [restructuring of packaging spec](https://github.com/w3c/miniapp-packaging/pull/8)
 
 ### 3. Others
-
+- Rule of PR acceptance
 - CJK meeting preparation
 - WG landing page info
