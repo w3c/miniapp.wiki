@@ -22,6 +22,8 @@ Because there are many different MiniApp platforms, in order to make cross-platf
 
 Questions:
 
+* According to my understanding, MiniApps are not completely consistent with the existing frontend webdev ecosystem, and have a special multi-process/thread architecture and DSLs. Do MiniApp frameworks use a methodology that's similar to the current MiniApp DSLs and APIs, or do the frameworks use a model that is closer to traditional Web development?
+
 ## MiniApps in New Scenarios
 
 MiniApps have also been used in some new scenarios, such as IoT and automotive.
