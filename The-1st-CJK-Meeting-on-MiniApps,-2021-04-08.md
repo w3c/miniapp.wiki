@@ -14,6 +14,8 @@ This topic is about the technical architecture of MiniApps, such as the hosting 
 
 Questions:
 
+* Why did MiniApp platforms choose a technical architecture different from that of traditional Web applications? Are there differences in the technical architecture between different MiniApp platforms?
+
 ## MiniApps Frameworks
 
 Because there are many different MiniApp platforms, in order to make cross-platform development more convenient, developers can utilize cross-platform frameworks.
