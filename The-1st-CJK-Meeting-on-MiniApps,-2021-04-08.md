@@ -31,3 +31,7 @@ Questions:
 MiniApps have also been used in some new scenarios, such as IoT and automotive.
 
 Questions:
+
+* In addition to the traditional mobile phone scenarios, what are the new scenarios? Is there a plan for incubation/standardization it in the MiniApps CG and/or collaborating with existing W3C groups?
+* What is the difference between MiniApps in different scenarios?
+* How to ensure the implementation of standards?
